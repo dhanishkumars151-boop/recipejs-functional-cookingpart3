@@ -1,0 +1,30 @@
+.steps-container,
+.ingredients-container {
+    display: none;
+    margin-top: 1rem;
+    padding: 0.75rem;
+    border-top: 1px solid #eee;
+}
+
+.steps-container.visible,
+.ingredients-container.visible {
+    display: block;
+}
+
+.step {
+    margin-left: 0.5rem;
+}
+
+.level-1 { margin-left: 1rem; }
+.level-2 { margin-left: 2rem; }
+.level-3 { margin-left: 3rem; }
+
+.toggle-btn {
+    margin: 0.4rem 0.3rem;
+    padding: 0.5rem 0.8rem;
+    border: none;
+    background: #667eea;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
